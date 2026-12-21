@@ -5276,6 +5276,21 @@
       "id": "spdusttalereligiouspsychosis",
       "publish_time": "2026-12-21T14:53:32.751Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "斯布林·尘埃传说衫斯战",
+        "en": "SP!DUSTTRALE Sans Fight"
+      },
+      "author": {
+        "zh": "鲁比亚团队",
+        "en": "Team Rubiar"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "spdusttalesansfight",
+      "publish_time": "2026-12-21T15:36:33.760Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "1.6.0",
