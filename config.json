@@ -5291,6 +5291,21 @@
       "id": "spdusttalesansfight",
       "publish_time": "2026-12-21T15:36:33.760Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "狂妄之人：金盏花",
+        "en": "Megalovania:Marigolds"
+      },
+      "author": {
+        "zh": "CK",
+        "en": "CK"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "megalovaniamarigolds",
+      "publish_time": "2026-12-21T17:52:18.311Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "1.6.0",
