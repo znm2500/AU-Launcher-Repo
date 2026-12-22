@@ -3,6 +3,11 @@
     "en": "You need to download the 1.2.0+launcher to play CYF games.\nJoin our QQ Group: 1085278242",
     "zh": "只有下载1.2.0+版本才能正常游玩CYF游戏\n欢迎加入QQ群：1085278242"
   },
+  "newest_version": "1.6.0",
+  "update_log": {
+    "en": "Add Traditional Chinese support",
+    "zh": "1.修复部分游戏打不开的情况\n2.统一aup格式"
+  },
   "games": [
     {
       "name": {
@@ -5310,7 +5315,7 @@
     {
       "name": {
         "zh": "传说之下：虚空召唤",
-        "en": "UNDERTALE: Call of the Void [Placek's Take]"
+        "en": "UNDERTALE: Call of the Void"
       },
       "author": {
         "zh": "Placek",
@@ -5322,10 +5327,5 @@
       "publish_time": "2026-12-22T16:47:51.095Z",
       "hot_score": 0
     }
-  ],
-  "newest_version": "1.6.0",
-  "update_log": {
-    "en": "Add Traditional Chinese support",
-    "zh": "1.修复部分游戏打不开的情况\n2.统一aup格式"
-  }
+  ]
 }
