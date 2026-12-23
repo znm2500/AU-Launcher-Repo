@@ -5341,6 +5341,21 @@
       "id": "remindatale",
       "publish_time": "2026-12-23T06:27:02.034Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "传说之下衫斯战",
+        "en": "UNDERTALE Sans Fight"
+      },
+      "author": {
+        "zh": "Temp一九",
+        "en": "Temp19"
+      },
+      "engine": "GameMaker",
+      "version": "0.0.1",
+      "id": "utsans19",
+      "publish_time": "2026-12-23T07:01:42.350Z",
+      "hot_score": 0
     }
   ]
 }
