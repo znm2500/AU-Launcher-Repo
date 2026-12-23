@@ -5326,6 +5326,21 @@
       "id": "cotvplacek",
       "publish_time": "2026-12-22T16:47:51.095Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "重生传说衫斯战",
+        "en": "REMINDATALE Sans Fight"
+      },
+      "author": {
+        "zh": "MrLincus",
+        "en": "MrLincus"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "remindatale",
+      "publish_time": "2026-12-23T06:27:02.034Z",
+      "hot_score": 0
     }
   ]
 }
