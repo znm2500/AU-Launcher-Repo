@@ -5381,6 +5381,21 @@
       "id": "termarchtale",
       "publish_time": "2026-12-23T18:15:14.452Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "八重终结倍增五阶段",
+        "en": "Ending!Ending Time Octet Phase5"
+      },
+      "author": {
+        "zh": "alpha-player",
+        "en": "alpha-player"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "eto5ending",
+      "publish_time": "2026-12-23T18:32:50.729Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "1.6.0",
