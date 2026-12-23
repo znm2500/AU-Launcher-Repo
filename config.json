@@ -5366,6 +5366,21 @@
       "id": "idutshanealpha",
       "publish_time": "2026-12-23T18:09:13.244Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "终末始元衫斯战",
+        "en": "TERMARCHTALE Sans Fight"
+      },
+      "author": {
+        "zh": "alpha-player",
+        "en": "alpha-player"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "termarchtale",
+      "publish_time": "2026-12-23T18:15:14.452Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "1.6.0",
