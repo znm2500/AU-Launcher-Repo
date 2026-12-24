@@ -5396,6 +5396,21 @@
       "id": "eto5ending",
       "publish_time": "2026-12-23T18:32:50.729Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "三角符文：调查项目",
+        "en": "DELTARUNE: SURVEY PROGRAM"
+      },
+      "author": {
+        "zh": "Team ShadowCrystal",
+        "en": "Team ShadowCrystal"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "drsurveyprogram",
+      "publish_time": "2026-12-24T04:53:07.831Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "1.6.0",
